@@ -112,6 +112,37 @@
     </li>
   </ul>
 </details>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证">⚙️ 环境变量</a></summary>
+  <ul class="list-style-none mx-4 px-1">
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#运行端口">运行端口</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#代理相关">代理相关</a>
+    </li>
+    <li class="my-2" style="padding-left: 48px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#代理地址">代理地址</a>
+    </li>
+    <li class="my-2" style="padding-left: 48px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#代理用户名密码">代理用户名&amp;密码</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#cookie-相关">Cookie 相关</a>
+    </li>
+    <li class="my-2" style="padding-left: 48px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#_u-cookie">_U Cookie</a>
+    </li>
+    <li class="my-2" style="padding-left: 48px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#kievrpssecauth-cookie">KievRPSSecAuth Cookie</a>
+    </li>
+    <li class="my-2" style="padding-left: 48px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#rwbf-cookie">RwBf Cookie</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#安全相关">安全相关</a>
+    </li>
+  </ul>
+</details>
 
 ### [🤔 常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
 
