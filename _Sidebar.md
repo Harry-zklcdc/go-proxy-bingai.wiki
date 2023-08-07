@@ -7,4 +7,6 @@
 * [🚀 Cloudfalre Worker 部署](/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署)
 * [✨ 反向代理](/Harry-zklcdc/go-proxy-bingai/wiki/反向代理)
 
+### 📌 使用教程
+
 ### [🤔 常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
