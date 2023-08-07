@@ -1,5 +1,6 @@
-- [Home](/Harry-zklcdc/go-proxy-bingai/wiki)
-- 部署教程
-- [常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
+### [Home](/Harry-zklcdc/go-proxy-bingai/wiki)
 
-待补充
+### 部署教程
+#### 待补充
+
+### [常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
