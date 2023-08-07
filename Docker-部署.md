@@ -19,8 +19,8 @@ tar -xzvf go-proxy-bingai-linux-amd64.tar.gz
 chmod +x go-proxy-bingai
 ```
 
-### 部署
-> 一下方式二选一
+### 4. 部署
+> 以下方式二选一
 
 #### Docker 命令行运行
 ```bash
