@@ -105,6 +105,9 @@
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#浏览器访问">浏览器访问</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#注意">注意</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#致谢">致谢</a>
     </li>
   </ul>
