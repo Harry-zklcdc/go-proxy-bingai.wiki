@@ -38,4 +38,4 @@ docker compose up -d
 ```
 
 
-### 接下来请参考 反向代理 章节
+### 接下来请参考 [反向代理](/Harry-zklcdc/go-proxy-bingai/wiki/反向代理) 章节
