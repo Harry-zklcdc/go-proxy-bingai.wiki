@@ -61,9 +61,6 @@
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/反向代理">✨ 反向代理</a></summary>
   <p>
     <ul class="list-style-none mx-4 px-1">
-      <li class="my-2" style="padding-left: 24px;">
-        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#萌新版">萌新版</a>
-      </li>
       <li class="my-2" style="padding-left: 36px;">
         <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#1-在vps上安装宝塔面板">1. 在VPS上安装宝塔面板。</a>
       </li>
