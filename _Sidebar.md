@@ -10,3 +10,5 @@
 ### 📌 使用教程
 
 ### [🤔 常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
+
+### [😊 赞助开发](/Harry-zklcdc/go-proxy-bingai/wiki/赞助开发)
