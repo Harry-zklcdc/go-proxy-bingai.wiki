@@ -19,12 +19,6 @@
       <li class="my-2" style="padding-left: 36px;">
         <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/二进制文件部署#部署">部署</a>
       </li>
-      <li class="my-2" style="padding-left: 48px;">
-        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/二进制文件部署#screen">Screen</a>
-      </li>
-      <li class="my-2" style="padding-left: 48px;">
-        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/二进制文件部署#后台运行">后台运行</a>
-      </li>
       <li class="my-2" style="padding-left: 36px;">
         <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/二进制文件部署#接下来请参考-反向代理-章节">接下来请参考 反向代理 章节</a>
       </li>
@@ -45,12 +39,6 @@
       </li>
       <li class="my-2" style="padding-left: 36px;">
         <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-%E9%83%A8%E7%BD%B2#部署">部署</a>
-      </li>
-      <li class="my-2" style="padding-left: 48px;">
-        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-%E9%83%A8%E7%BD%B2#docker-命令行运行">Docker 命令行运行</a>
-      </li>
-      <li class="my-2" style="padding-left: 48px;">
-        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-%E9%83%A8%E7%BD%B2#docker-compose-部署">Docker Compose 部署</a>
       </li>
       <li class="my-2" style="padding-left: 36px;">
         <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-%E9%83%A8%E7%BD%B2#接下来请参考-反向代理-章节">接下来请参考 反向代理 章节</a>
