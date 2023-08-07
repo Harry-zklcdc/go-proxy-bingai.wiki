@@ -61,13 +61,13 @@
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#2-根据宝塔的提示安装nginx">2. 根据宝塔的提示，安装Nginx。</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#4-添加网站">4. 添加网站</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#3-添加网站">3. 添加网站</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#5-配置ssl">5. 配置SSL</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#4-配置ssl">4. 配置SSL</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#6-设置反向代理">6. 设置反向代理</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86#5-设置反向代理">5. 设置反向代理</a>
     </li>
   </ul>
 </details>
