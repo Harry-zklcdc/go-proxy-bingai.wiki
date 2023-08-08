@@ -6,7 +6,7 @@
 ### Q: Sorry, your network don't support this Feature / 正在尝试连接, 请稍后
 > **原因:** 部署服务器IP被封禁, 或对应服务的 `turing/conversation/create` 接口暂时不可用
 >
-> **解决办法:** 更换部署服务器出口IP; 或挂代理 (包括但不限于 `warp-cli`、`v*n`等)
+> **解决办法:** 更换部署服务器出口IP; 或部署服务器挂代理 (包括但不限于 `warp-cli`、`v*n`等)
 
 ### Q: 无效域, 请联系管理员后重试 / 人机验证
 > **原因:** 触发人机验证
