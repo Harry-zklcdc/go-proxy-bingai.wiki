@@ -3,7 +3,7 @@
 >
 > 解决办法: 检查对应服务的 `sydney/ChatHub` 接口是否正常; 检查检查Cookie是否填写正确
 
-### Q: Sorry, your network don't support this featy
+### Q: Sorry, your network don't support this Feature
 > 原因: 部署服务器IP被封禁
 >
 > 解决办法: 更换部署服务器出口IP; 或挂代理(包括但不限于 `warp-cli`、`v*n`等)
