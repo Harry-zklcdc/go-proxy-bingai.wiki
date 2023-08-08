@@ -13,7 +13,7 @@
 >
 > 解决办法: 用对应Cookie的账号在 [NewBing](https://new.bing.com)中提问一次, 即可解锁风控; 或参考 [wiki/解决-无效域&人机验证](/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证)
 >
-> PS: 目前仅可用于 [Cloudflare Worker 部署](/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署), 其他部署方式的解决方案请等待简化方法开发完成
+> PS: 后者目前仅可用于 [Cloudflare Worker 部署](/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署), 其他部署方式的解决方案请等待简化方法开发完成
 
 ### Q: 人机验证
 > 原因: 同上
