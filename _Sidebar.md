@@ -1,6 +1,10 @@
 ### [🏠 Home](/Harry-zklcdc/go-proxy-bingai/wiki)
 
+---
+
 ### [🚀 演示站](/Harry-zklcdc/go-proxy-bingai/wiki/演示站)
+
+---
 
 ### 📖 部署教程
 
@@ -72,6 +76,8 @@
   </ul>
 </details>
 
+---
+
 ### 📌 使用教程
 
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/获取-Cookie">🍩 获取 Cookie</a></summary>
@@ -129,6 +135,10 @@
   </ul>
 </details>
 
+---
+
 ### [🤔 常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
+
+---
 
 ### [😊 赞助开发](/Harry-zklcdc/go-proxy-bingai/wiki/赞助开发)
