@@ -62,6 +62,8 @@
     </li>
   </ul>
 </details>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署">💡 HuggingFace 部署</a></summary>
+</details>
 
 ### 📌 使用教程
 
