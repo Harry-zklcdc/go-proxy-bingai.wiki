@@ -14,6 +14,11 @@ wget https://raw.githubusercontent.com/Harry-zklcdc/go-proxy-bingai/master/docke
 2. 运行
 ```bash
 docker compose up -d
+3. 后续升级
+```bash
+cd PathToFold # 进入对应文件夹
+docker compose pull && docker compose up -d
+```
 ```
 
 
