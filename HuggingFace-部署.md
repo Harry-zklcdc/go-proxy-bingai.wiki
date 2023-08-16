@@ -175,6 +175,6 @@ app_port: 8080
 
 ## 感谢
 
-@laogou717 提出方法 B站主页: [Link](https://space.bilibili.com/46377861) 博客: [Link](https://www.laogou717.com/)
+[@laogou717](https://github.com/laogou717) 提出方法 B站主页: [Link](https://space.bilibili.com/46377861) 博客: [Link](https://www.laogou717.com/)
 
-@MkStoler 总结此方法
+[@MkStoler](https://github.com/MkStoler) 总结此方法
