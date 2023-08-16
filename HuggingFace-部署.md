@@ -8,7 +8,7 @@
 
 ## 1. 注册：
 
-1.打开[[这个网址](https://huggingface.co/)](https://huggingface.co/)
+1.打开[这个网址](https://huggingface.co/)
 
 2.右上角`sign up`；
 
