@@ -145,9 +145,9 @@ app_port: 8080
 
 1. 观察你的页面上有没有以下图标之一：
 
->   ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/715184de-e460-4841-87df-99b400316816)——**祝贺你，成功了！**
+>   ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/26365d8a-7af3-4d32-9bfd-0211b6da9a7d)——**祝贺你，成功了！**
 >
->   ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/26365d8a-7af3-4d32-9bfd-0211b6da9a7d)——**等一会，稍安勿躁，还没部署完！不行的话，看看你的`readme.md`填写对了吗？**
+>   ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/715184de-e460-4841-87df-99b400316816)——**等一会，稍安勿躁，还没部署完！不行的话，看看你的`readme.md`填写对了吗？**
 >
 >   **No application file**——**dockerfile忘记保存了吧？**
 >
