@@ -6,6 +6,10 @@
 > 2. 如果你出现了**奇怪的错误**，**先回忆一下步骤做对了吗**。
 > 3. 不知道什么时候会被封，大家贴出来自己部署的，共享一下，咱不要注册太多，多了微软封这个服务！
 
+## 0.5. 一键部署
+
+[![image](https://camo.githubusercontent.com/ba70ca1f05c27211bd0c30f9ff4f4232d9855a94a0941fa2a40a38b736b60c26/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2545372538322542392545352538372542422545392538332541382545372542442542322d2546302539462541342539372d666666)](https://huggingface.co/login?next=%2Fspaces%2Fdongsiqie%2Fbing%3Fduplicate%3Dtrue%26visibility%3Dpublic)
+
 ## 1. 注册：
 
 1.打开[这个网址](https://huggingface.co/)
