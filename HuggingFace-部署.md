@@ -161,15 +161,11 @@ app_port: 8080
 
 ## 5. 获取地址（`Public`专享）
 
-1.点击上栏的`App`，进入APP主界面。
-
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/fdf7b3ea-8037-4b60-bf4b-258e183efd95)
-
-2.点上面的三个点（更多），然后再点 `Embed this Space`
+1.点上面的三个点（更多），然后再点 `Embed this Space`
 
 ![447a92062370eec9dbdf1c92950db7f7](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/38e636da-e076-4fda-af04-374711b5376c)
 
-3.记下网址，大改长这样：
+2.记下网址，大改长这样：
 
 ![ef3a830474b45f33c40a563875c6d257](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/43a660db-8661-4e64-8632-f5155b6e27f6)
 
