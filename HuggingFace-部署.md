@@ -8,6 +8,8 @@
 
 ## 0.5. 一键部署
 
+> 点击下方按钮，可以直接跳过步骤2、3
+
 [![image](https://camo.githubusercontent.com/ba70ca1f05c27211bd0c30f9ff4f4232d9855a94a0941fa2a40a38b736b60c26/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2545372538322542392545352538372542422545392538332541382545372542442542322d2546302539462541342539372d666666)](https://huggingface.co/login?next=%2Fspaces%2Fdongsiqie%2Fbing%3Fduplicate%3Dtrue%26visibility%3Dpublic)
 
 ## 1. 注册：
@@ -163,22 +165,33 @@ app_port: 8080
 
 ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/fdf7b3ea-8037-4b60-bf4b-258e183efd95)
 
-2.看，应该是启动了。
+2.点上面的三个点（更多），然后再点 `Embed this Space`
 
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/23187fec-7be9-4c7f-98ce-eb7b007358f9)
+![447a92062370eec9dbdf1c92950db7f7](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/38e636da-e076-4fda-af04-374711b5376c)
 
-3.这个时候点击右上角**齿轮——服务选择**
+3.记下网址，大改长这样：
 
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/22f5e13b-f28c-4c18-8c16-23d8bf161dff)
+![ef3a830474b45f33c40a563875c6d257](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/43a660db-8661-4e64-8632-f5155b6e27f6)
 
-4.记下本站的网址，大改长这样：
+#### https://你的名字-Space名称.hf.space
 
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/fd737ddf-fbd5-418d-b34e-85b78cceffd4)
+## 6. 重新部署
 
-   ### https://你的名字-Space名称.hf.space
+> 可以用于重新部署、更换IP、更新升级等
+
+1. 点上面三个点（更多）, 然后点 `Settings`
+
+![51400ead05a9f54e47ad26153d2d5110](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/ba9ebebb-6954-4ca9-b7b8-b058a4bcf21f)
+
+2. 点击 `Factory reboot`
+
+![fa7cf5aafe401e14a2d564cc163cb702](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/959c1fe2-4494-4434-bddc-3353452edca8)
+
 
 ## 感谢
 
 [@laogou717](https://github.com/laogou717) 提出方法 B站主页: [Link](https://space.bilibili.com/46377861) 博客: [Link](https://www.laogou717.com/)
 
 [@MkStoler](https://github.com/MkStoler) 总结此方法
+
+[@yangjianchuan](https://github.com/yangjianchuan) 完善此教程
