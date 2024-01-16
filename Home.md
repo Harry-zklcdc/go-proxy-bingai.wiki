@@ -1,4 +1,4 @@
-🎉 Welcome to the go-proxy-bingai wiki!
+> ## 🎉 Welcome to the go-proxy-bingai wiki!
 
 ### [🏠 Home](/Harry-zklcdc/go-proxy-bingai/wiki)
 
