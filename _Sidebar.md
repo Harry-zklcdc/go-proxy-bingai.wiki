@@ -160,6 +160,22 @@
     </li>
   </ul>
 </details>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI">📌 BingAPI</a></summary>
+  <ul class="list-style-none mx-4 px-1">
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI#列出模型">列出模型</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI#聊天">聊天</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI#图像创建">图像创建</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI#模型列表">模型列表</a>
+    </li>
+  </ul>
+</details>
 
 ### [🤔 常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
 
