@@ -1,8 +1,6 @@
 ## 列出模型
 
-```
-GET /v1/models` 或 `GET /api/v1/models
-```
+`GET /v1/models` 或 `GET /api/v1/models`
 
 ### 请求参数
 
@@ -43,9 +41,7 @@ GET /v1/models` 或 `GET /api/v1/models
 
 ## 聊天
 
-```
-POST /v1/chat/completion` 或 `POST /api/v1/chat/completion
-```
+`POST /v1/chat/completion` 或 `POST /api/v1/chat/completion`
 
 ### 请求参数
 
@@ -82,9 +78,9 @@ POST /v1/chat/completion` 或 `POST /api/v1/chat/completion
 
 ## 图像创建
 
-```
-POST/v1/images/generations` 或 `POST /api/v1/images/generations
-```
+> 需要配置 `_U` Cookie, 即配置 `Go_Proxy_BingAI_USER_TOKEN` 系列环境变量
+
+`POST/v1/images/generations` 或 `POST /api/v1/images/generations`
 
 ### 请求参数
 
