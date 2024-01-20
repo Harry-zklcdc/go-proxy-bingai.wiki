@@ -130,3 +130,7 @@
 | Precise-g4t-offline  | GPT4-Turbo 精准模式, 不联网搜索 |
 | Balanced-g4t-offline | GPT4-Turbo 平衡模式, 不联网搜索 |
 | Creative-g4t-offline | GPT4-Turbo 创造模式, 不联网搜索 |
+
+## 接入案例
+
+* ChatGPT Next Web: [https://harry-zklcdc-chatgpt-next-web.hf.space](https://harry-zklcdc-chatgpt-next-web.hf.space)
