@@ -41,7 +41,7 @@
 
 ## 聊天
 
-`POST /v1/chat/completion` 或 `POST /api/v1/chat/completion`
+`POST /v1/chat/completions` 或 `POST /api/v1/chat/completions`
 
 ### 请求参数
 
