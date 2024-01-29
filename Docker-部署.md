@@ -136,6 +136,8 @@ wsl.exe -update
 
 依次点击 `docker` -> `docker-compose.yml` -> `Download raw file`, 将下载后的文件移动至某文件夹中
 
+> 或直接点击此链接 [https://raw.githubusercontent.com/Harry-zklcdc/go-proxy-bingai/master/docker/docker-compose.yml](https://raw.githubusercontent.com/Harry-zklcdc/go-proxy-bingai/master/docker/docker-compose.yml), 右键另存为
+
 <img width="1290" alt="image-20240129154908200" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/2cffa9a5-a678-4eba-862f-2960d804501d">
 
 
