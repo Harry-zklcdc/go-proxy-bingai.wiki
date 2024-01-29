@@ -24,7 +24,7 @@
 
 > [!TIP]
 >
-> 如果你要部署「[人机验证服务](https://github.com/Harry-zklcdc/go-bingai-pass)」的话, 请点击下面这个按钮
+> 如果你要**单独**部署「[人机验证服务](https://github.com/Harry-zklcdc/go-bingai-pass)」的话, 请点击下面这个按钮
 >
 > **如果你不知道什么是「人机验证服务」, 那请无视，并接下去操作**
 >
