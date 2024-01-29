@@ -20,7 +20,7 @@
 
 编辑项目名称后, 点击「保存」按钮
 
-> 这个项目名称没写好不用担心，后面可以修改
+> 这个项目名称没写好不用担心, 后面可以修改
 
 <img width="1288" alt="image-20240129225851124" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/16f9a6ef-c9bb-4dd9-bbb2-81577c79ae74">
 
@@ -28,7 +28,7 @@
 
 ## 3. 编辑代码
 
-点击「编辑代码」按钮，进入编辑模式
+点击「编辑代码」按钮, 进入编辑模式
 
 <img width="1030" alt="image-20240129230000356" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/b9bead5c-cd29-4ddb-a499-987143b9409a">
 
@@ -38,7 +38,7 @@
 
 <img width="1290" alt="image-20240129230530154" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/5a260ceb-ba00-4f43-baaa-21632c715b7d">
 
-然后返回编辑器中，全部删除后，粘贴内容
+然后返回编辑器中, 全部删除后, 粘贴内容
 
 <img width="1290" alt="image-20240129230823092" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/fa66e84a-4ae4-4505-9cec-5915e4a2931a">
 
@@ -52,7 +52,7 @@ https://zklcdc-pass.hf.space
 
 <img width="1289" alt="image-20240129230938978" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/d84e4073-fc21-4964-b903-66a91bb19812">
 
-然后点击左侧「文件浏览器」，右键添加文件, 文件名为 `bjs.js`
+然后点击左侧「文件浏览器」, 右键添加文件, 文件名为 `bjs.js`
 
 <img width="1286" alt="image-20240129231110235" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/ca6bfb9a-79fc-47e1-8bed-e4e9041856d2">
 
@@ -62,9 +62,9 @@ https://zklcdc-pass.hf.space
 
 <img width="1290" alt="image-20240129231314401" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/59bddfdf-1c51-41f8-a6cc-0a43944f8eeb">
 
-将复制的内容保存粘贴至 br.js 中，效果如下
+将复制的内容保存粘贴至 br.js 中, 效果如下
 
-> 这里会出现很多报错，不用理会即可
+> 这里会出现很多报错, 不用理会即可
 
 <img width="1287" alt="image-20240129231405409" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/fcb56bcf-f6f2-4818-ac2c-8f913899f9cf">
 
@@ -92,6 +92,6 @@ https://zklcdc-pass.hf.space
 >
 > 请先确保域名绑定至 Cloudflare
 
-在Worker 控制台中，选择「触发器」-> 「添加自定义域」即可实现自定义域名
+在Worker 控制台中, 选择「触发器」-> 「添加自定义域」即可实现自定义域名
 
 ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/2ed65815-9544-4f48-b11f-08f8da3a184e)
