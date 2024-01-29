@@ -1,5 +1,3 @@
-# HuggingFace 部署
-
 > [!TIP]
 >
 > 此教程主要是用于部署 BingAI 本体 + 人机验证服务器
