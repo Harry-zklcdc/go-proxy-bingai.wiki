@@ -146,7 +146,7 @@ wsl.exe -update
 
 > [!IMPORTANT]
 >
-> 其中 `172.17.0.1` 代表在容器中访问本机端口, Windows/macOS 下要修改为 `host.docker.internal`
+> 其中 `172.17.0.1` 代表在容器中访问宿主机, Windows/macOS 下要修改为 `host.docker.internal`
 >
 > 如需要代理, 请取消注释对应的环境变量, 并编辑
 
