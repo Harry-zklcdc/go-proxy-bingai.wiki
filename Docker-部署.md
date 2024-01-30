@@ -62,8 +62,6 @@ sudo curl -sSL get.docker.com | sh /dev/stdin --mirror AzureChinaCloud
 
 ##### Windows 专业版的打开方法（家庭版也需要做）
 
-![image-20240129152351328](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/8e2e5d52-b8a1-464c-9b71-1a9c745b6098)
-
 ![0cf03edc631edf52de2368710bbf8c60](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/e8dbdc40-24cf-45b8-99e1-cd3810177053)
 
 ![f575f7d6756f8908acf7ef5fca25b314](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/c4372bfc-bfee-4f64-82ad-9997a4658a97)
