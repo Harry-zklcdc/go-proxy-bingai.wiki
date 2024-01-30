@@ -20,7 +20,7 @@
 
 > **原因:** 触发人机验证
 >
-> **解决办法:** 配置「人机验证服务」; 或用对应Cookie的账号在 [[NewBing](https://new.bing.com/)](https://new.bing.com)中提问一次, 即可解锁风控;
+> **解决办法:** 配置「人机验证服务」; 或用对应Cookie的账号在 [NewBing](https://new.bing.com/)中提问一次, 即可解锁风控;
 
 ### Q: 频繁触发人机验证
 
@@ -50,4 +50,4 @@
 
 > **原因:** 无
 >
-> **解决办法:** 查看 [[PR#31](https://github.com/Harry-zklcdc/go-proxy-bingai/pull/31)](https://github.com/Harry-zklcdc/go-proxy-bingai/pull/31)
+> **解决办法:** 查看 [PR#31](https://github.com/Harry-zklcdc/go-proxy-bingai/pull/31)
