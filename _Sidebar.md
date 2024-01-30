@@ -162,48 +162,16 @@
     </li>
   </ul>
 </details>
-<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/通过微软虚拟机过人机验证">🌈 通过微软虚拟机过人机验证</a></summary>
-  <ul class="list-style-none mx-4 px-1">
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/通过微软虚拟机过人机验证#登陆微软虚拟机">登陆微软虚拟机</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/通过微软虚拟机过人机验证#登陆bing">登陆bing</a>
-    </li>
-  </ul>
-</details>
-<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证">🤔 解决 无效域&人机验证</a></summary>
-  <ul class="list-style-none mx-4 px-1">
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#简化方法开发中">简化方法开发中……</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#下载-whistle-client">下载 whistle-client</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#安装证书">安装证书</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#添加域">添加域</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#配置规则">配置规则</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#浏览器访问">浏览器访问</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#注意">注意</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/解决-无效域&人机验证#致谢">致谢</a>
-    </li>
-  </ul>
-</details>
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量">⚙️ 环境变量</a></summary>
   <ul class="list-style-none mx-4 px-1">
     <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#运行端口">运行端口</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#人机验证接口">人机验证接口</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#基础域相关">基础域相关</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/环境变量#代理相关">代理相关</a>
