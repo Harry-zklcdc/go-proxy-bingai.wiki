@@ -86,6 +86,8 @@ https://zklcdc-pass.hf.space
 
 > [!NOTE]
 >
+> Cloudflare Worker 提供的域名在中国大陆地区易遭受 DNS 污染导致无法访问，建议绑定域名
+>
 > **如果你是小白, 那么就在这停止一切操作**
 
 > [!IMPORTANT]
