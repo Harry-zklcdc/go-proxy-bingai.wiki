@@ -4,6 +4,97 @@
 
 ### 📖 部署教程
 
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署">🤗 HuggingFace 部署</a></summary>
+  <ul class="list-style-none mx-4 px-1">
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#1-注册-huggingface-账号">1. 注册 Huggingface 账号</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#2-复制空间">2. 复制空间</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#3-获取空间链接">3. 获取空间链接</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#4-后续升级">4. 后续升级</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#5-进阶教程">5. 进阶教程</a>
+    </li>
+  </ul>
+</details>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署">🚀 Cloudfalre Worker 部署</a></summary>
+  <ul class="list-style-none mx-4 px-1">
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#1-注册-cloudflare-账号">1. 注册 Cloudflare 账号</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#2-创建-worker">2. 创建 Worker</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#3-编辑代码">3. 编辑代码</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#4-获取访问链接">4. 获取访问链接</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#5-进阶教程---自定义域名">5. 进阶教程 - 自定义域名</a>
+    </li>
+  </ul>
+</details>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署">△ Vercel 部署</a></summary>
+  <ul class="list-style-none mx-4 px-1">
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署#1-注册账号">1. 注册账号</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署#2-部署项目">2. 部署项目</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署#3-绑定域名">3. 绑定域名</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署#4-修改-cloudflare-worker-路由">4. 修改 Cloudflare Worker 路由</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署#5-后续升级">5. 后续升级</a>
+    </li>
+  </ul>
+</details>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署">🐋 Docker 部署</a></summary>
+  <ul class="list-style-none mx-4 px-1">
+    <li class="my-2" style="padding-left: 36px;">
+      <details><summary><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#1-安装-docker">1. 安装 Docker</a></summary>
+        <ul class="list-style-none mx-4 px-1">
+          <li class="my-2" style="padding-left: 36px;">
+            <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#linux">Linux</a>
+          </li>
+          <li class="my-2" style="padding-left: 36px;">
+            <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#macos">macOS</a>
+          </li>
+          <li class="my-2" style="padding-left: 36px;">
+            <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#windows">Windows</a>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#2-下载-docker-composeyml-编排文件">2. 下载 docker-compose.yml 编排文件</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#3-编辑环境变量">3. 编辑环境变量</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#4-启动容器">4. 启动容器</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#5-反向代理">5. 反向代理</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#6-后续升级">6. 后续升级</a>
+    </li>
+  </ul>
+</details>
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/二进制文件部署">🍒 二进制文件部署</a></summary>
   <ul class="list-style-none mx-4 px-1">
     <li class="my-2" style="padding-left: 36px;">
@@ -23,26 +114,6 @@
     </li>
   </ul>
 </details>
-<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署">🐋 Docker 部署</a></summary>
-  <ul class="list-style-none mx-4 px-1">
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#部署">部署</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Docker-部署#接下来请参考-反向代理-章节">接下来请参考 反向代理 章节</a>
-    </li>
-  </ul>
-</details>
-<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署">🚀 Cloudfalre Worker 部署</a></summary>
-  <ul class="list-style-none mx-4 px-1">
-    <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#部署方式">部署方式</a>
-    </li>
-    <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#已知问题">已知问题</a>
-    </li>
-  </ul>
-</details>
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/反向代理">✨ 反向代理</a></summary>
   <ul class="list-style-none mx-4 px-1">
     <li class="my-2" style="padding-left: 36px;">
@@ -59,37 +130,6 @@
     </li>
     <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/反向代理#5-设置反向代理">5. 设置反向代理</a>
-    </li>
-  </ul>
-</details>
-<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署">🤗 HuggingFace 部署</a></summary>
-  <ul class="list-style-none mx-4 px-1">
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#0-阅读前警告">0. 阅读前警告</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#05-一键部署">0.5. 一键部署</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#1-注册">1. 注册</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#2-建立space">2. 建立space</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#3-部署dockerfile">3. 部署dockerfile</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#4-验证成功or失败">4. 验证成功or失败</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#5-获取地址public专享">5. 获取地址public专享</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#6-重新部署">6. 重新部署</a>
-    </li>
-    <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#感谢">感谢</a>
     </li>
   </ul>
 </details>
