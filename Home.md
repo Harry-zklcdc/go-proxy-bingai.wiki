@@ -1,5 +1,7 @@
 > ## 🎉 Welcome to the go-proxy-bingai wiki!
 
+## 目录
+
 ### [🏠 Home](/Harry-zklcdc/go-proxy-bingai/wiki)
 
 ### [🚀 演示站](/Harry-zklcdc/go-proxy-bingai/wiki/演示站)
@@ -209,3 +211,11 @@
 ### [🤔 常见问题](/Harry-zklcdc/go-proxy-bingai/wiki/FAQ)
 
 ### [😊 赞助开发](/Harry-zklcdc/go-proxy-bingai/wiki/赞助开发)
+
+## 🙋🏻‍♂️ 用户交流
+
+[![加入 QQ 频道](https://img.shields.io/badge/加入_QQ_频道-ProxyBingAI🚀-blue?style=flat-square&logo=tencent-qq&color=red)](https://pd.qq.com/s/55utr9wd4)
+
+[![Github Issus](https://img.shields.io/github/issues/Harry-zklcdc/go-proxy-bingai?style=flat-square&logo=github)](https://github.com/Harry-zklcdc/go-proxy-bingai/issues)
+
+[![加入 Telegram 频道](https://img.shields.io/badge/加入_Telegram_频道-ProxyBingAI🚀-blue?style=flat-square&logo=telegram)](https://t.me/GoProxyBingAI)
