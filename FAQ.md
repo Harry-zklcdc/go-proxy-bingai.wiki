@@ -26,7 +26,7 @@
 
 > **原因:** 触发风控, 风控包括但不限于IP风险和行为风险 (包括但不限于频繁提问、频繁更换出口IP)
 >
-> **解决办法:** 使用固定且低风险的可访问NewBing的IP, 配置「人机验证服务」, 避免使用各大IDC (如AWS、Vercel、Cloudflare、HuggingFace等, 不包括Azure) 的IP
+> **解决办法:** 使用固定且低风险的可访问NewBing的IP, 配置「[人机验证服务](https://github.com/Harry-zklcdc/go-bingai-pass)」, 避免使用各大IDC (如AWS、Vercel、Cloudflare、HuggingFace等, 不包括Azure) 的IP
 
 ### Q: 循环/一直人机验证
 
