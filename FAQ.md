@@ -46,6 +46,12 @@
 >
 > ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/bcfb035a-ecee-4f0c-b315-90d999f94eaf)
 
+### Q: 如何使用 OpenAI 格式 API
+
+> **原因:** 无
+>
+> **解决办法:** 查看 [Wiki - BingAPI](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI)
+
 ### Q: 如何自动同步代码
 
 > **原因:** 无
