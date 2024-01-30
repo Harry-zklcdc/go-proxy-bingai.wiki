@@ -94,4 +94,4 @@ https://zklcdc-pass.hf.space
 
 在Worker 控制台中, 选择「触发器」-> 「添加自定义域」即可实现自定义域名
 
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/2ed65815-9544-4f48-b11f-08f8da3a184e)
+![d64fcdab4dc44504909cc6faa86ae8a1](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/6f0de2c5-1dd4-4801-b163-6d485836c73d)
