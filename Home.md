@@ -1,6 +1,6 @@
 > ## 🎉 Welcome to the go-proxy-bingai wiki!
 
-## 目录
+## 📚 目录
 
 ### [🏠 Home](/Harry-zklcdc/go-proxy-bingai/wiki)
 
