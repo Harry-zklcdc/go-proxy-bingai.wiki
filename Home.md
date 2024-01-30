@@ -25,6 +25,22 @@
     </li>
   </ul>
 </details>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署"> ☐ CodeSandbox 部署</a></summary>
+  <ul class="list-style-none mx-4 px-1">
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#1-注册-codesandbox-账号">1. 注册 CodeSandbox 账号</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#2-部署项目">2. 部署项目</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#3-获取访问链接">3. 获取访问链接</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#4-后续升级">4. 后续升级</a>
+    </li>
+  </ul>
+</details>
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署">🚀 Cloudfalre Worker 部署</a></summary>
   <ul class="list-style-none mx-4 px-1">
     <li class="my-2" style="padding-left: 24px;">
@@ -44,7 +60,7 @@
     </li>
   </ul>
 </details>
-<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署"> ▲ Vercel 部署</a></summary>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署">▲ Vercel 部署</a></summary>
   <ul class="list-style-none mx-4 px-1">
     <li class="my-2" style="padding-left: 24px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Vercel-部署#1-注册账号">1. 注册账号</a>
