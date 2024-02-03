@@ -5,6 +5,7 @@
   <img width="560px" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/c940e284-03dc-4445-9fb2-b5ab2d85adf5" />
 </div>
 
+---
 
 > [!NOTE]
 > 此值仅用于错误信息收集, **不做任何追踪、行为分析等侵犯隐私行为, 仅供错误信息分析使用**。
