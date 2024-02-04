@@ -89,15 +89,18 @@ https://zklcdc-pass.hf.space
 
 ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/de5ceb88-b996-43ec-9868-19e0f9e8546b)
 
-然后在路由中添加`刚才绑定的域名 + /sydney/*`, 比如：
+然后在路由中添加`刚才绑定的域名 + /sydney/*` 和 `刚才绑定的域名 + /designer/rtc/*`, 比如：
 
 ~~~bash
 bingai-demo.zklcdc.xyz/sydney/*
+bingai-demo.zklcdc.xyz/designer/rtc/*
 ~~~
 
 然后区域选择你的域名, 最后点击「添加路由」
 
 ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/0a487856-4745-48c2-be45-63c4f5f78d3c)
+
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/49dea2bf-84d2-4d6e-b0c2-14fc77165e15)
 
 等待 Vercel 部署完成, 即可使用绑定的域名访问
 
