@@ -1,3 +1,5 @@
+> OpenAI 格式 API 调用 BingAI
+
 ## 列出模型
 
 `GET /v1/models` 或 `GET /api/v1/models`
