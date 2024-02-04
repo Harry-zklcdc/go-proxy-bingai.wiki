@@ -31,9 +31,11 @@
 > [![部署到HuggingFace](https://huggingface.co/datasets/huggingface/badges/raw/main/deploy-on-spaces-md.svg)](https://huggingface.co/spaces/zklcdc/pass?duplicate=true&visibility=public)
 
 
-然后点击下面的 「Duplicate Space」按钮
+填入`APIKEY`, 然后点击下面的 「Duplicate Space」按钮
 
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/2c79f5a6-421f-4765-bcb3-a09ee1efad21)
+> `APIKEY` 自行设置一个值即可, 该值是用于 [BingAPI](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI) 的认证
+
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/051f9198-994e-4687-8563-0333c633acc7)
 
 接下来会跳转到一个新的地址
 
