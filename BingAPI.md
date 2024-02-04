@@ -1,4 +1,4 @@
-> OpenAI 格式 API 调用 BingAI
+> 使用 OpenAI 格式 API 调用 BingAI
 
 ## 列出模型
 
