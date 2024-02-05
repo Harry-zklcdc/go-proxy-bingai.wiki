@@ -74,7 +74,7 @@
 
 
 
-## 5. 进阶教程
+## 5. 进阶教程 - 自动更新/定时重启
 
 > [!NOTE]
 >
@@ -111,3 +111,7 @@ Name 输入 `HF_TOKEN`, Secret 就输入刚才获取的`HuggingFace TOKEN`的值
 然后再点击「Variables」, 然后再点击「New repository variable」, **一共要添加三个环境变量**, 分别填入 `COMMIT_EMAIL`、`HF_USERNAME`、`SPACE_NAME`, 分别代表你的邮箱、HuggingFace的用户名、HuggingFace的空间名（如果没改, 就填 go-proxy-bingai）
 
 之后再点击上面的 「Actions」, 点击「启用 Actions」，这样就可以每六个小时自动重建一次了
+
+## 6. 进阶教程 - 自定义域名
+
+查看 [discussions#338](https://github.com/Harry-zklcdc/go-proxy-bingai/discussions/338)
