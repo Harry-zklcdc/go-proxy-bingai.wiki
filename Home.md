@@ -23,7 +23,10 @@
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#4-后续升级">4. 后续升级</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#5-进阶教程">5. 进阶教程</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#5-进阶教程---自动更新定时重启">5. 进阶教程 - 自动更新定时重启</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#6-进阶教程---自定义域名">6. 进阶教程 - 自定义域名</a>
     </li>
   </ul>
 </details>
@@ -40,6 +43,9 @@
     </li>
     <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#4-后续升级">4. 后续升级</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#5-进阶教程---自定义域名">5. 进阶教程 - 自定义域名</a>
     </li>
   </ul>
 </details>
