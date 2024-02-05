@@ -62,7 +62,7 @@ https://zklcdc-pass.hf.space
 
 <img width="1290" alt="image-20240129231314401" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/59bddfdf-1c51-41f8-a6cc-0a43944f8eeb">
 
-将复制的内容保存粘贴至 br.js 中, 效果如下
+将复制的内容保存粘贴至 bjs.js 中, 效果如下
 
 > 这里会出现很多报错, 不用理会即可
 
