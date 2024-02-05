@@ -55,3 +55,7 @@
 然后在键盘上输入 `Shift`+`Ctrl/CMD`+`P` , 然后在弹出的输入框中输入 `rebuild`，选择第二项回车，等待构建完成，即升级到最新版本
 
 <img width="1386" alt="image-20240130155524395" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/2db79f34-4825-4ea8-ae0c-de15d6ec77a4">
+
+## 5. 进阶教程 - 自定义域名
+
+查看 [discussions#338](https://github.com/Harry-zklcdc/go-proxy-bingai/discussions/338)
