@@ -31,11 +31,13 @@
 > [![部署到HuggingFace](https://huggingface.co/datasets/huggingface/badges/raw/main/deploy-on-spaces-md.svg)](https://huggingface.co/spaces/zklcdc/pass?duplicate=true&visibility=public)
 
 
-填入`APIKEY`, 然后点击下面的 「Duplicate Space」按钮
+填入`APIKEY`、`CF_ZERO_TRUST_TOKEN`, 然后点击下面的 「Duplicate Space」按钮
 
 > `APIKEY` 自行设置一个值即可, 该值是用于 [BingAPI](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI) 的认证
+>
+> `CF_ZERO_TRUST_TOKEN` 是在进阶教程中使用的, 如果你是小白, 可以不填
 
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/051f9198-994e-4687-8563-0333c633acc7)
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/5479d7c5-d129-4599-a2d4-d4143a6c5ea9)
 
 接下来会跳转到一个新的地址
 
