@@ -19,7 +19,7 @@
 >
 > **如果你不知道什么是「人机验证服务」, 那请无视，并接下去操作**
 >
-> [![Edit BingAI](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/p/github/Harry-zklcdc/go-bingai-pass/main?import=true)
+> [![Edit BingAI](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/p/github/Harry-zklcdc/go-bingai-pass/tree/main?import=true)
 
 
 进入页面后，点击右上角的「Fork」按钮
