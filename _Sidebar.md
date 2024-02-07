@@ -151,7 +151,10 @@
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/反向代理#4-配置ssl">4. 配置SSL</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/反向代理#5-设置反向代理">5. 设置反向代理</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/反向代理#5-设置配置文件">5. 设置配置文件</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/反向代理#6-设置反向代理">6. 设置反向代理</a>
     </li>
   </ul>
 </details>
