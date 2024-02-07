@@ -8,11 +8,7 @@
 
 ### 📖 部署教程
 
-> ![NOTE]
->
-> 2024.02.07
->
-> HuggingFace 部署方式被封杀
+> 2024.02.07 HuggingFace 部署方式被封杀
 
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署">🤗 <del>HuggingFace 部署</del>（已失效）</a></summary>
   <ul class="list-style-none mx-4 px-1">
