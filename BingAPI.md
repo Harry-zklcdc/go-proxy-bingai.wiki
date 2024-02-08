@@ -135,4 +135,4 @@
 
 ## 接入案例
 
-* ChatGPT Next Web: [https://harry-zklcdc-chatgpt-next-web.hf.space](https://harry-zklcdc-chatgpt-next-web.hf.space)
+* ChatGPT Next Web: [https://bingapi.zklcdc.xyz](https://bingapi.zklcdc.xyz)
