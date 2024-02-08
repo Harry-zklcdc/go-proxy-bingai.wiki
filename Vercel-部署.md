@@ -47,7 +47,7 @@
 在「Environment Variables」中填入`BYPASS_SERVER`, 即「人机验证服务地址」, 比如
 
 ```bash
-https://zklcdc-pass.hf.space
+https://bypass.zklcdc.xyz
 ```
 
 效果如下, 然后点击「Add」按钮
