@@ -45,7 +45,7 @@
 然后修改第 8 行内容为「人机验证服务」地址, 比如
 
 ~~~bash
-https://zklcdc-pass.hf.space
+https://bypass.zklcdc.xyz
 ~~~
 
 效果如下
