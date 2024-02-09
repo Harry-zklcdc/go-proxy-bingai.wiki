@@ -1,3 +1,6 @@
+> [!WARNING]
+> 2024.02.07 HuggingFace 部署方式已被封杀
+
 > [!NOTE]
 >
 > 此教程主要是用于部署 BingAI 本体 + 人机验证服务器
