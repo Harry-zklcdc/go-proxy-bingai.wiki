@@ -1,4 +1,4 @@
-> ## 🎉 Welcome to the go-proxy-bingai wiki!
+> ## 🎉 Welcome to the Go-Proxy-BingAI Wiki!
 
 ## 📚 目录
 
@@ -11,7 +11,7 @@
 > [!NOTE]
 > 2024.02.07 HuggingFace 部署方式已被封杀
 
-<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署">🤗 <del>HuggingFace 部署</del>（已失效）</a></summary>
+<details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署">🤗 <del>HuggingFace 部署</del></a>（已失效）</summary>
   <ul class="list-style-none mx-4 px-1">
     <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/HuggingFace-部署#1-注册-huggingface-账号">1. 注册 Huggingface 账号</a>
