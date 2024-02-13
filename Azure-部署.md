@@ -102,6 +102,7 @@ CF_ZERO_TRUST_TOKEN=xxx    # 必填, 用于「进阶教程 - 自定义域名」,
 
 > [!WARNING]
 > Azure 应用服务每天有使用限额, 在「应用程序服务」找到对应的应用进入后点击「配额」即可查看剩余额度
+>
 > 当日额度用完之后无法继续使用, 等待至第二天（0:00 UTC）刷新后可继续访问
 
 ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/8507149a-90cc-4a75-9443-b4b191350d5f)
