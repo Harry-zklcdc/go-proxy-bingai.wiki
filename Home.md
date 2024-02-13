@@ -28,6 +28,9 @@
     <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Azure-部署#6-进阶教程---自定义域名">6. 进阶教程 - 自定义域名</a>
     </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Azure-部署#%EF%B8%8F-注意">⚠️ 注意</a>
+    </li>
   </ul>
 </details>
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署"> ☐ CodeSandbox 部署</a></summary>
