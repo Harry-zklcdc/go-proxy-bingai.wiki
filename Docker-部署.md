@@ -4,6 +4,8 @@
 >
 > 请选择对应的系统安装 Docker
 
+---
+
 ### Linux
 
 先安装 `curl`, 具体安装方式请出门右拐隔壁百度 or Google
@@ -28,7 +30,7 @@ sudo curl -sSL get.docker.com | sh /dev/stdin --mirror AzureChinaCloud
 
 至此, 你已完成 Linux 系统下 Docker 的安装, 请看下一步
 
-
+---
 
 ### macOS
 
@@ -46,7 +48,7 @@ sudo curl -sSL get.docker.com | sh /dev/stdin --mirror AzureChinaCloud
 
 至此, 你已完成 macOS 系统下 Docker 的安装, 请看下一步
 
-
+---
 
 ### Windows
 
