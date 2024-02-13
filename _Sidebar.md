@@ -41,7 +41,10 @@
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#4-后续升级">4. 后续升级</a>
     </li>
     <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#5-进阶教程---自定义域名">5. 进阶教程 - 自定义域名</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#5-进阶教程---配置环境变量">5. 进阶教程 - 配置环境变量</a>
+    </li>
+    <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/CodeSandbox-部署#6-进阶教程---自定义域名">6. 进阶教程 - 自定义域名</a>
     </li>
   </ul>
 </details>
