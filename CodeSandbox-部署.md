@@ -1,5 +1,3 @@
-# CodeSandbox 部署
-
 ## 1. 注册 CodeSandbox 账号
 
 具体注册方法请出门右拐隔壁百度 or Google
