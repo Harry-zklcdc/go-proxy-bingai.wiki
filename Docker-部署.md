@@ -4,9 +4,9 @@
 >
 > 请选择对应的系统安装 Docker
 
----
-
 ### Linux
+
+<details><summary>点击查看详细教程</summary>
 
 先安装 `curl`, 具体安装方式请出门右拐隔壁百度 or Google
 
@@ -30,9 +30,11 @@ sudo curl -sSL get.docker.com | sh /dev/stdin --mirror AzureChinaCloud
 
 至此, 你已完成 Linux 系统下 Docker 的安装, 请看下一步
 
----
+</details>
 
 ### macOS
+
+<details><summary>点击查看详细教程</summary>
 
 进入以下网址
 
@@ -48,9 +50,11 @@ sudo curl -sSL get.docker.com | sh /dev/stdin --mirror AzureChinaCloud
 
 至此, 你已完成 macOS 系统下 Docker 的安装, 请看下一步
 
----
+</details>
 
 ### Windows
+
+<details><summary>点击查看详细教程</summary>
 
 #### 设置 Hyper-V
 
@@ -128,7 +132,7 @@ wsl.exe -update
 
 ![image-20240129152914245](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/bcea2cd6-4a8f-418f-bde1-1fb84018e41e)
 
-
+</details>
 
 
 
