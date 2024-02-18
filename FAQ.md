@@ -1,8 +1,8 @@
 ### Q: 正在尝试重新连接...
 
-> **原因:** 对应服务的 `sydney/ChatHub` 接口不可用
+> **原因:** 对应服务的 `sydney/ChatHub` 接口不可用; 或者使用 CodeSandbox 部署, 并使用 `*.csb.app` 链接访问, 导致带上了一些意料之外的 Cookie 导致无法使用
 >
-> **解决办法:** 检查对应服务的 `sydney/ChatHub` 接口是否正常; 检查检查Cookie是否填写正确
+> **解决办法:** 检查对应服务的 `sydney/ChatHub` 接口是否正常; 检查检查Cookie是否填写正确; CodeSandbox 部署请参考 [#338](https://github.com/Harry-zklcdc/go-proxy-bingai/discussions/338) 解决
 
 ### Q: Sorry, your network don't support this Feature / 正在尝试连接, 请稍后
 
