@@ -191,6 +191,9 @@
 
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/获取-Cookie">🍩 获取 Cookie</a></summary>
   <ul class="list-style-none mx-4 px-1">
+  <li class="my-2" style="padding-left: 36px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/获取-Cookie#一键登录">一键登录</a>
+    </li>
     <li class="my-2" style="padding-left: 36px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/获取-Cookie#可选-cookie">可选 Cookie</a>
     </li>
