@@ -1,3 +1,12 @@
+> [!NOTE]
+> BingAPI 体验 APIKey 分发系统 地址: https://oneapi.zklcdc.xyz
+>
+> 请使用 Github 账号注册 & 登录
+>
+> 注册后可加入[交流群](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki#%EF%B8%8F-%E7%94%A8%E6%88%B7%E4%BA%A4%E6%B5%81) (QQ 频道、Telegram、Discord)后私聊 @ProxyBingAI🚀频道小助手 发送 /getkey 即可获取体验额度兑换码
+
+---
+
 > 使用 OpenAI 格式 API 调用 BingAI
 
 ## 列出模型
