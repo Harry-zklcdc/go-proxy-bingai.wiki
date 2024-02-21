@@ -59,6 +59,10 @@
 * `model`: 必填, 模型
 * `messages`: 必填, 消息列表, 同 OpenAI 格式
 * `stream`: 可选, 流式输出
+* `temperature `: 可选, 模型名为 `gpt-3.5-turbo` 和 `gpt-4-turbo-preview` 时控制模型使用。
+   - `temperature` ∈ [0, 0.75] 为 精准模式
+   - `temperature` ∈ (0.75, 1.25) 为 平衡模式
+   - `temperature` ∈ [1.25, 2] 为 创造模式
 
 ### 返回示例
 
@@ -129,6 +133,8 @@
 | 模型名称             | 说明                            |
 | -------------------- | ------------------------------- |
 | dall-e-3             | 画图模型, 目前仅有              |
+| gpt-3.5-turbo        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise<br />`temperature` ∈ (0.75, 1.25) = Balanced<br />`temperature` ∈ [1.25, 2] = Creative |
+| gpt-4-turbo-preview        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-g4t<br />`temperature` ∈ (0.75, 1.25) = Balanced-g4t<br />`temperature` ∈ [1.25, 2] = Creative-g4t |
 | Precise              | 精准模式, 联网搜索              |
 | Balanced             | 平衡模式, 联网搜索              |
 | Creative             | 创造模式, 联网搜索              |
