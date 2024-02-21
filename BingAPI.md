@@ -151,3 +151,4 @@
 ## 接入案例
 
 * ChatGPT Next Web: [https://bingapi.zklcdc.xyz](https://bingapi.zklcdc.xyz)
+* OneAPI: [https://oneapi.zklcdc.xyz](https://oneapi.zklcdc.xyz)
