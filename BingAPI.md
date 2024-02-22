@@ -134,7 +134,9 @@
 | -------------------- | ------------------------------- |
 | dall-e-3             | 画图模型, 目前仅有              |
 | gpt-3.5-turbo        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise<br />`temperature` ∈ (0.75, 1.25) = Balanced<br />`temperature` ∈ [1.25, 2] = Creative |
+| gpt-3.5-turbo-16k        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-18k<br />`temperature` ∈ (0.75, 1.25) = Balanced-18k<br />`temperature` ∈ [1.25, 2] = Creative-18k |
 | gpt-4-turbo-preview        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-g4t<br />`temperature` ∈ (0.75, 1.25) = Balanced-g4t<br />`temperature` ∈ [1.25, 2] = Creative-g4t |
+| gpt-4-32k       | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-g4t-18k<br />`temperature` ∈ (0.75, 1.25) = Balanced-g4t-18k<br />`temperature` ∈ [1.25, 2] = Creative-g4t-18k |
 | Precise              | 精准模式, 联网搜索              |
 | Balanced             | 平衡模式, 联网搜索              |
 | Creative             | 创造模式, 联网搜索              |
@@ -147,6 +149,15 @@
 | Precise-g4t-offline  | GPT4-Turbo 精准模式, 不联网搜索 |
 | Balanced-g4t-offline | GPT4-Turbo 平衡模式, 不联网搜索 |
 | Creative-g4t-offline | GPT4-Turbo 创造模式, 不联网搜索 |
+| Precise-18k              | 精准模式, 18k上下文, 联网搜索              |
+| Balanced-18k             | 平衡模式, 18k上下文, 联网搜索              |
+| Creative-18k             | 创造模式, 18k上下文, 联网搜索              |
+| Precise-18k-offline      | 精准模式, 18k上下文, 不联网搜索            |
+| Balanced-18k-offline     | 平衡模式, 18k上下文, 不联网搜索            |
+| Creative-18k-offline     | 创造模式, 18k上下文, 不联网搜索            |
+| Precise-g4t-18k          | GPT4-Turbo 精准模式, 18k上下文, 联网搜索   |
+| Balanced-g4t-18k         | GPT4-Turbo 平衡模式, 18k上下文, 联网搜索   |
+| Creative-g4t-18k         | GPT4-Turbo 创造模式, 18k上下文, 联网搜索   |
 
 ## 接入案例
 
