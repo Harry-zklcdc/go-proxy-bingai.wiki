@@ -130,6 +130,9 @@
 
 ## 模型列表
 
+> [!NOTE]
+> `-vision` 后缀表示添加 视觉输入功能, 例如 `Creative-vision`、`Balanced-18k-vision`、`Precise-g4t-vision`
+
 | 模型名称             | 说明                            |
 | -------------------- | ------------------------------- |
 | dall-e-3             | 画图模型, 目前仅有              |
@@ -137,6 +140,7 @@
 | gpt-3.5-turbo-16k        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-18k<br />`temperature` ∈ (0.75, 1.25) = Balanced-18k<br />`temperature` ∈ [1.25, 2] = Creative-18k |
 | gpt-4-turbo-preview        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-g4t<br />`temperature` ∈ (0.75, 1.25) = Balanced-g4t<br />`temperature` ∈ [1.25, 2] = Creative-g4t |
 | gpt-4-32k       | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-g4t-18k<br />`temperature` ∈ (0.75, 1.25) = Balanced-g4t-18k<br />`temperature` ∈ [1.25, 2] = Creative-g4t-18k |
+| gpt-4-vision-preview        | 默认为 1<br />`temperature` ∈ [0, 0.75] = Precise-g4t-vision<br />`temperature` ∈ (0.75, 1.25) = Balanced-g4t-vision<br />`temperature` ∈ [1.25, 2] = Creative-g4t-vision |
 | Precise              | 精准模式, 联网搜索              |
 | Balanced             | 平衡模式, 联网搜索              |
 | Creative             | 创造模式, 联网搜索              |
