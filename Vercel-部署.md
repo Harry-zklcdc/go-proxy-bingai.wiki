@@ -2,10 +2,6 @@
 >
 > 在正式进行 Vercel 部署之前请先完成「[Cloudflare Worker 部署](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-%E9%83%A8%E7%BD%B2)」, 并确保域名绑定至 Cloudflare
 
-> [!WARNING]
->
-> Vercel 部署方式无法使用 [BingAPI](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI)
-
 ## 1. 注册账号
 
 > [!NOTE]
