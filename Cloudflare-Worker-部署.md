@@ -1,72 +1,118 @@
+# Cloudflare Worker 部署
+
 ## 1. 注册 Cloudflare 账号
 
 具体注册方法请出门右拐隔壁百度 or Google
 
 
 
-## 2. 创建 Worker
+## 2. 一键部署
 
-进入控制面板后, 依次点击 「Worker 和 Pages」-> 「创建应用程序」
+登录账户后, 点击下面按钮
 
-![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/7133f88b-b70e-4d49-807f-77bea03d2c14)
+[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Harry-zklcdc/go-proxy-bingai)
 
-在跳转页面中点击「创建 Worker」
+> [!NOTE]
+>
+> ### ☝🏻 这是个按钮, ☝🏻 这真的是个按钮
 
-<img width="1291" alt="image-20240129225618243" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/9365d244-3063-47e8-bc19-cd041d42ef9e">
+点击「Authorize Workers」, 登录 Github 账号授权 Cloudflare
 
-编辑项目名称后, 点击「保存」按钮
+![image-20240308100821060](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/241edb52-b1ef-4a2c-8525-bfa3d148391b)
 
-> 这个项目名称没写好不用担心, 后面可以修改
+点击「I have a account」
 
-<img width="1288" alt="image-20240129225851124" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/16f9a6ef-c9bb-4dd9-bbb2-81577c79ae74">
+![image-20240308100942925](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/219fc538-e412-4a52-913c-6c4878d50325)
+
+然后点击「Worker Dashboard」
+
+![image-20240308101056834](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/4b4a96be-90b3-40cc-9b50-b214980f2ab2)
+
+复制 「Account ID」
+
+![image-20240308101224693](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/da6f8b64-f6e1-40c0-b812-54f86d8b97c0)
+
+粘贴至前一步的「Account ID」输入框中
+
+![image-20240308101342895](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/4df45a68-855f-4acd-a9be-6d0da63a49a5)
+
+然后点击「My Profile」-> 「创建令牌」
+
+![image-20240308101452825](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/4d21f38a-f313-4d66-baf9-83ce1df93f02)
+
+![image-20240308101620496](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/41e82d1b-27ea-44a0-8cfe-ae66233544ad)
+
+选择第四项「编辑 Cloudflare Workers」, 点击「使用模板」
+
+![image-20240308101741689](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/3974817c-2787-4148-95f9-96f58ef78aee)
+
+然后修改 `账户资源` 的值为 `你的账号`, `区域资源`为`所有区域`
+
+![image-20240308102630538](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/cd20fa0a-b75d-489d-85c0-49a063abea8a)
+
+然后点击「继续以显示摘要」
+
+![image-20240308102827159](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/9d91e08b-743b-476a-b74e-5b2f46b97ac2)
+
+点击「创建令牌」
+
+![image-20240308103110802](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/db6cde35-cf88-4fde-a58a-d3b204dabc17)
+
+然后点击「Copy」按钮复制 API 令牌
+
+![image-20240308103153901](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/0309e295-d77a-4d27-918e-706e2169347f)
+
+粘贴至一键部署的框中, 点击「Connect account」
+
+![aac580cdb2ba5305991c02e46baea0de](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/eb3bb593-13df-4a67-976d-4fbb5f369e51)
+
+然后依次点击「Fork the repository」-> 「Repository Actions」->「I understand my workflows, go ahead and enable them」, 以启用Github Action
+
+![image-20240308103835724](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/a0d89011-edb5-4622-9bb0-c40f6420e936)
+
+回到上级页面, 依次点击「Workflows enabled」->「Deploy」
+
+![image-20240308104056663](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/d29844b4-6eda-4da1-984c-3f4507e1c213)
+
+![image-20240308104056663](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/61bd2df3-03ed-4c1f-98ea-91552d867600)
+
+回到 Fork 的仓库中, 点击「Actions」, 有如下结果即部署成功
+
+![image-20240308104412895](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/ae35e302-c3cf-4662-badb-926b56b19565)
 
 
 
-## 3. 编辑代码
+## 3. 编辑环境变量
 
-点击「编辑代码」按钮, 进入编辑模式
+进入 Cloudflare 控制面板, 依次点击「Workers 和 Pages」->「go-proxy-bingai」
 
-<img width="1030" alt="image-20240129230000356" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/b9bead5c-cd29-4ddb-a499-987143b9409a">
+![image-20240308104701268](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/8992ec5d-852a-4cba-8518-f41ac4a510a6)
 
-然后访问 https://github.com/Harry-zklcdc/go-proxy-bingai/blob/master/cloudflare/worker.js
+点击「设置」->「变量」->「添加变量」
 
-点击 「Copy raw file」
+![image-20240308104918168](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/50b3cd36-64b8-45e0-a9b9-5a7f317bb3da)
 
-<img width="1290" alt="image-20240129230530154" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/5a260ceb-ba00-4f43-baaa-21632c715b7d">
+添加以下两个变量
 
-然后返回编辑器中, 全部删除后, 粘贴内容
+```bash
+APIKEY=sk-xxxxxx #设置为自定义值
+BYPASS_SERVER=https://bypass.zklcdc.xyz #也可以为自己的人机验证服务地址
+```
 
-<img width="1290" alt="image-20240129230823092" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/fa66e84a-4ae4-4505-9cec-5915e4a2931a">
+然后点击「保存并部署」
 
-然后修改第 8 行内容为「人机验证服务」地址, 比如
+![image-20240308105132697](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/aab9ebba-e9e9-4838-9a79-5349516e21a7)
 
-~~~bash
-https://bypass.zklcdc.xyz
-~~~
+其他可用环境变量
 
-效果如下
-
-<img width="1289" alt="image-20240129230938978" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/d84e4073-fc21-4964-b903-66a91bb19812">
-
-然后点击左侧「文件浏览器」, 右键添加文件, 文件名为 `bjs.js`
-
-<img width="1286" alt="image-20240129231110235" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/ca6bfb9a-79fc-47e1-8bed-e4e9041856d2">
-
-<img width="1287" alt="image-20240129231203922" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/8ef9d8cc-fb33-443e-b1fa-8396ca36d104">
-
-接着访问这个网址: https://github.com/Harry-zklcdc/go-proxy-bingai/blob/master/cloudflare/bjs.js, 点击 「Copy raw file」
-
-<img width="1290" alt="image-20240129231314401" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/59bddfdf-1c51-41f8-a6cc-0a43944f8eeb">
-
-将复制的内容保存粘贴至 bjs.js 中, 效果如下
-
-> 这里会出现很多报错, 不用理会即可
-
-<img width="1287" alt="image-20240129231405409" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/fcb56bcf-f6f2-4818-ac2c-8f913899f9cf">
-
-然后点击「保存并部署」即可
-
-<img width="1289" alt="image-20240129231612563" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/8cb0b346-5640-4823-bb03-276001b70d5b">
+```bash
+Go_Proxy_BingAI_USER_TOKEN     # _U Cookie
+USER_KievRPSSecAuth            # KievRPSSecAuth Cookie
+USER_RwBf                      # RwBf Cookie
+USER_MUID                      # MUID Cookie
+Go_Proxy_BingAI_BLANK_API_KEY  # 是否确定APIKEY为空，否则APIKEY为设置的值, 或随机生成
+NIGHTLY                        # nightly版本
+```
 
 
 
@@ -78,11 +124,17 @@ https://bypass.zklcdc.xyz
 
 
 
-## 5. 进阶教程 - 自定义域名
+## 5. 后续升级
+
+在 Fork 的项目地址中, 点击「Sync Fork」, 等待 Actions 自动部署完成后即可
+
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/16ca803a-fe4b-431e-97b0-f04b8a217220)
+
+
+
+## 6. 进阶教程 - 自定义域名
 
 > [!NOTE]
->
-> Cloudflare Worker 提供的域名在中国大陆地区易遭受 DNS 污染导致无法访问，建议绑定域名
 >
 > **如果你是小白, 那么就在这停止一切操作**
 
