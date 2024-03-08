@@ -1,5 +1,3 @@
-# Cloudflare Worker 部署
-
 ## 1. 注册 Cloudflare 账号
 
 具体注册方法请出门右拐隔壁百度 or Google
