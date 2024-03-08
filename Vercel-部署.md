@@ -28,6 +28,9 @@
 
 ## 2. 部署项目
 
+> [!TIP]
+> 如果你已经完成了「[Cloudflare Worker 部署](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-%E9%83%A8%E7%BD%B2)」，可以直接进入在 Vercel 导入仓库的步骤
+
 进入 Github [项目地址](https://github.com/Harry-zklcdc/go-proxy-bingai), 点击「Fork 按钮」
 
 <img width="1288" alt="image-20240130135009512" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/97f94fff-dc9d-4ff3-9f59-2daea7ce5042">
