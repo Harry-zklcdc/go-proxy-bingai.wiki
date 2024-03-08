@@ -72,7 +72,7 @@
 
 ![image-20240308104056663](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/d29844b4-6eda-4da1-984c-3f4507e1c213)
 
-![image-20240308104056663](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/61bd2df3-03ed-4c1f-98ea-91552d867600)
+![image-20240308104211055](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/ba10541f-b258-4619-8988-149ad1672eb2)
 
 回到 Fork 的仓库中, 点击「Actions」, 有如下结果即部署成功
 
