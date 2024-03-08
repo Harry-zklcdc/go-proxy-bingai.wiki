@@ -101,10 +101,12 @@ BYPASS_SERVER=https://bypass.zklcdc.xyz #也可以为自己的人机验证服务
 
 ![image-20240308105132697](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/aab9ebba-e9e9-4838-9a79-5349516e21a7)
 
-其他可用环境变量
+### 可用环境变量
 
 ```bash
-Go_Proxy_BingAI_USER_TOKEN     # _U Cookie
+APIKEY                         # BingAPI APIKEY
+BYPASS_SERVER                  # Bypass Server 链接
+Go_Proxy_BingAI_USER_TOKEN     # _U Cookie, 可配置多个, 使用 "," 分隔
 USER_KievRPSSecAuth            # KievRPSSecAuth Cookie
 USER_RwBf                      # RwBf Cookie
 USER_MUID                      # MUID Cookie
