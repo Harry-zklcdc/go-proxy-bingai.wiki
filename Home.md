@@ -8,6 +8,9 @@
 
 ### 📖 部署教程
 
+> [!TIP]
+> 📢 所有部署方式均已支持 [BingAPI](/Harry-zklcdc/go-proxy-bingai/wiki/BingAPI) 调用 🎉
+
 <details><summary><a href="/Harry-zklcdc/go-proxy-bingai/wiki/Azure-部署">⚡️ Azure 部署</a></summary>
   <ul class="list-style-none mx-4 px-1">
     <li class="my-2" style="padding-left: 36px;">
