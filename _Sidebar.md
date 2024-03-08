@@ -57,16 +57,19 @@
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#1-注册-cloudflare-账号">1. 注册 Cloudflare 账号</a>
     </li>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#2-创建-worker">2. 创建 Worker</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#2-一键部署">2. 一键部署</a>
     </li>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#3-编辑代码">3. 编辑代码</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#3-编辑环境变量">3. 编辑环境变量</a>
     </li>
     <li class="my-2" style="padding-left: 24px;">
       <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#4-获取访问链接">4. 获取访问链接</a>
     </li>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#5-进阶教程---自定义域名">5. 进阶教程 - 自定义域名</a>
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#5-后续升级">5. 后续升级</a>
+    </li>
+    <li class="my-2" style="padding-left: 24px;">
+      <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-部署#6-进阶教程---自定义域名">6. 进阶教程 - 自定义域名</a>
     </li>
   </ul>
 </details>
