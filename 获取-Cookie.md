@@ -5,6 +5,9 @@
 
 ## 一键登录
 
+> [!TIP]
+> 无需科学环境, 跳转到 `cn.bing.com` 也可获取 Cookie
+
 ### WIndows / Android / macOS
 
 > [!NOTE]
