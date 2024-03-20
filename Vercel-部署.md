@@ -93,6 +93,7 @@ https://bypass.zklcdc.xyz
 ~~~bash
 bingai-demo.zklcdc.xyz/sydney/*
 bingai-demo.zklcdc.xyz/designer/rtc/*
+bingai-demo.zklcdc.xyz/opaluqu/*
 ~~~
 
 然后区域选择你的域名, 最后点击「添加路由」
