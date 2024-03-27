@@ -1,7 +1,49 @@
 > [!NOTE]
-> 以下方式三选一
+> 以下方式四选一
 >
 > 注: 一键登录方便快捷, 全平台可用, 推荐使用; 可选 Cookie 的安全性更高, 完整 Cookie 建议在自行部署的情况下使用
+
+## 账号登录
+
+> [!TIP]
+> 可使用密码、邮箱、2FA登录三种方式
+
+### 密码登录
+
+<details><summary>💡 点击查看详细操作</summary>
+
+选择「密码登录」
+
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/8da685c2-8692-4a8f-82db-ccf30e078015)
+
+然后点「确定」即可
+
+</details>
+
+### 邮箱登录
+
+<details><summary>💡 点击查看详细操作</summary>
+
+选择「邮箱验证码登录」
+
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/cb862258-1fe7-45a7-856b-37282cef0309)
+
+点击「获取邮箱验证码」，然后点击「确定」即可登录
+
+</details>
+
+### 2FA登录
+
+<details><summary>💡 点击查看详细操作</summary>
+
+选择「2FA登录」
+
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/0a1f699d-a4f1-4f3d-9ee4-780775a70635)
+
+点击「确定」之后，会显示验证码，在「Authenticator」软件中选择对应的验证码即可登录
+
+
+</details>
 
 ## 一键登录
 
@@ -12,9 +54,12 @@
 
 > [!NOTE]
 >
-> 安卓可以安装可安装插件的浏览器, 例如 [Kiwi 浏览器](https://github.com/kiwibrowser/src.next/releases)
+> 安卓可以安装可安装插件的浏览器, 例如 [[Kiwi 浏览器](https://github.com/kiwibrowser/src.next/releases)](https://github.com/kiwibrowser/src.next/releases)
 >
-> macOS 安装 Chromium 内核浏览器, 例如 [Chrome 浏览器](https://www.google.com/chrome/)、[Edge 浏览器](https://www.microsoft.com/zh-cn/edge/download)
+> macOS 安装 Chromium 内核浏览器, 例如 [[Chrome 浏览器](https://www.google.com/chrome/)](https://www.google.com/chrome/)、[[Edge 浏览器](https://www.microsoft.com/zh-cn/edge/download)](https://www.microsoft.com/zh-cn/edge/download)
+
+<details><summary>💡 点击查看详细操作</summary>
+
 
 #### 1. 安装 TamperMonkey（油猴）插件
 
@@ -59,13 +104,16 @@
 
 ![image-20240220004146163](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/863b65f7-9bdf-4ba4-b328-20a07ddee6ca)
 
----
+</details>
 
 ### iOS / iPadOS / macOS
 
 > [!WARNING]
 >
 > 请使用 Safari 浏览器
+
+<details><summary>💡 点击查看详细操作</summary>
+
 
 #### 1. 安装 UserScript
 
@@ -131,7 +179,7 @@
 
 ![image-20240220010752275](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/688ef0a9-8f7c-4a6b-a570-05f36136fccf)
 
----
+</details>
 
 ## 可选 Cookie
 
@@ -151,4 +199,3 @@
 将 Cookie 的值复制, 然后粘贴至对应输入框中
 
 ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/1986ba6b-7d24-4925-96f2-1e4499f37781)
-
