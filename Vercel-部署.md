@@ -56,6 +56,13 @@ https://bypass.zklcdc.xyz
 然后再点击「Deploy」按钮, 等待部署完成, 在此期间可以先完成接下来的操作
 
 
+### ⚠️ 注意
+
+如果部署错误, 请更改 Node 版本为 `18.x`
+
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/d5f27b6f-36f2-44d6-bbd2-c573dcd7a003)
+
+
 
 ## 3. 绑定域名
 
