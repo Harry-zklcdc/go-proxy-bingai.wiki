@@ -10,20 +10,20 @@
 
 进入 [Vercel 官网](https://vercel.com/), 点击右上角的「Sign Up」按钮开始注册
 
-<img width="1288" alt="image-20240130133646673" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/69eb1835-c344-4bfc-a622-793c7dea0f74">
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/69eb1835-c344-4bfc-a622-793c7dea0f74)
 点击「Hobby」, 并填入你的用户名, 然后点击「Continue」
 
-<img width="1285" alt="image-20240130133933476" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/1c0c2243-24a2-4dd5-8d40-ba0e47d0452a">
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/1c0c2243-24a2-4dd5-8d40-ba0e47d0452a)
 
 点击「Continue with Github」, 登录并绑定你的 Github 账号
 
-<img width="1288" alt="image-20240130134004519" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/7975020c-1672-45dd-aa06-864e8a2c762e">
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/7975020c-1672-45dd-aa06-864e8a2c762e)
 
 进入此页面, 代表注册完成 🎉！
 
 > 点击 Install 来连接 Github 和 Vercel
 
-<img width="1287" alt="image-20240130134401223" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/72fa70f2-cb32-46b0-b298-4991c162af27">
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/72fa70f2-cb32-46b0-b298-4991c162af27)
 
 
 ## 2. 部署项目
@@ -33,15 +33,15 @@
 
 进入 Github [项目地址](https://github.com/Harry-zklcdc/go-proxy-bingai), 点击「Fork 按钮」
 
-<img width="1288" alt="image-20240130135009512" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/97f94fff-dc9d-4ff3-9f59-2daea7ce5042">
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/97f94fff-dc9d-4ff3-9f59-2daea7ce5042)
 
 然后点击「Create fork」按钮
 
-<img width="1288" alt="image-20240130135046269" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/e6cb6e37-1424-4a5f-a9ad-ba1a73941bea">
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/e6cb6e37-1424-4a5f-a9ad-ba1a73941bea)
 
 等待 fork 完成后, 回到Vercel, 找到刚才fork 的项目, 点击「Import」按钮
 
-<img width="1288" alt="image-20240130135340560" src="https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/bd99665c-b892-4945-b07e-bf26aa1c0e31">
+![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/bd99665c-b892-4945-b07e-bf26aa1c0e31)
 
 在「Environment Variables」中填入`BYPASS_SERVER`, 即「人机验证服务地址」, 比如
 
