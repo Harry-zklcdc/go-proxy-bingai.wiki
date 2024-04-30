@@ -46,7 +46,7 @@
 在「Environment Variables」中填入`BYPASS_SERVER`, 即「人机验证服务地址」, 比如
 
 ```bash
-https://bypass.zklcdc.xyz
+https://bypass.b1ng.chat
 ```
 
 效果如下, 然后点击「Add」按钮
