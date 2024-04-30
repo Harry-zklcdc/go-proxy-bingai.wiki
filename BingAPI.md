@@ -1,5 +1,5 @@
 > [!NOTE]
-> BingAPI 体验 APIKey 分发系统 地址: https://oneapi.zklcdc.xyz
+> BingAPI 体验 APIKey 分发系统 地址: https://one.b1ng.chat
 >
 > 请使用 Github 账号注册 & 登录
 >
