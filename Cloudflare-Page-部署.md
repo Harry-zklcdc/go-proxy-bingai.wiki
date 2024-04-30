@@ -51,7 +51,7 @@
 然后点击「环境变量」, 点击「添加变量」, 设置 `BYPASS_SERVER` 的值如下, 或自己部署的 ByPass 服务地址
 
 ```bash
-https://bypass.zklcdc.xyz
+https://bypass.b1ng.chat
 ```
 
 其他可用的环境变量可查看「[Cloudflare Worker 部署 - 可用环境变量](https://github.com/Harry-zklcdc/go-proxy-bingai/wiki/Cloudflare-Worker-%E9%83%A8%E7%BD%B2#%E5%8F%AF%E7%94%A8%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)」
