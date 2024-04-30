@@ -94,7 +94,7 @@
 
 ```bash
 APIKEY=sk-xxxxxx #设置为自定义值
-BYPASS_SERVER=https://bypass.zklcdc.xyz #也可以为自己的人机验证服务地址
+BYPASS_SERVER=https://bypass.b1ng.chat #也可以为自己的人机验证服务地址
 ```
 
 然后点击「保存并部署」
