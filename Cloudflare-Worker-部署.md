@@ -104,6 +104,7 @@ BYPASS_SERVER=https://bypass.b1ng.chat #也可以为自己的人机验证服务�
 ### 可用环境变量
 
 ```bash
+Go_Proxy_BingAI_AUTH_KEY       # 授权密码
 APIKEY                         # BingAPI APIKEY
 BYPASS_SERVER                  # Bypass Server 链接
 Go_Proxy_BingAI_USER_TOKEN     # _U Cookie, 可配置多个, 使用 "," 分隔
