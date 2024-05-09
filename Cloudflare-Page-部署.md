@@ -61,20 +61,28 @@ https://bypass.b1ng.chat
 然后点击保存并部署, 等待构建部署完成即可
 
 
+## 4. 设置兼容版本
 
-## 4. 获取访问链接
+进入 Pages，依次点击「设置」-> 「函数」 -> 「生产兼容日期」/「预览兼容日期」
+
+![091328fd6d79df2fa63736414495fd2d](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/b9bf20ba-c1f6-4a4f-bba0-50ea9dbae60b)
+
+选择日期大于等于 `2024-04-29` 即可
+
+
+## 5. 获取访问链接
 
 > [!TIP]
 >
 > 一共两种方法可以获取访问链接, 任选其一即可
 
-### 4.1 部署页面
+### 5.1 部署页面
 
 在部署完成界面, 会显示对应的访问链接
 
 ![image](https://github.com/Harry-zklcdc/go-proxy-bingai/assets/21104213/445b9dfc-9a6e-4556-ac99-e8460e97daed)
 
-### 4.2 Workers & Pages 控制台
+### 5.2 Workers & Pages 控制台
 
 在 Workers & Pages 控制台找到下面的链接即可
 
@@ -82,7 +90,7 @@ https://bypass.b1ng.chat
 
 
 
-## 5. 后续升级
+## 6. 后续升级
 
 在 Fork 的项目地址中, 点击「Sync Fork」, 等待 Cloudflare Page 自动部署完成后即可
 
@@ -90,7 +98,7 @@ https://bypass.b1ng.chat
 
 
 
-## 6. 进阶教程 - 自定义域名
+## 7. 进阶教程 - 自定义域名
 
 > [!NOTE]
 >
